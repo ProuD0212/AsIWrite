@@ -51,15 +51,27 @@ const SSI_WORDS = ['날씨', '마음씨', '아저씨', '아가씨', '솜씨', '�
 /** "<name> 씨" — particles may follow ("민수 씨도", "마틴수씨가") */
 const SSI_RE = /([가-힣]{1,4})\s?씨/g;
 
-/** "마틴수 씨" when the listener is 김민수: a mangled name breaks the fiction. */
-export function wrongNameAddressed(t: string, allowed: string[]): boolean {
+/**
+ * "마틴수 씨" when the listener is 김민수: a mangled name breaks the fiction.
+ * A spaced name counts by each part too ("리리엘 에버하트 씨" is caught as "에버하트" — that is the listener, not a
+ * stranger), and anyone the draft already mentions may be addressed ("…클로에 씨가 요즘 친하대요" when the draft
+ * passes on a rumor about 클로에 애쉬포드). Both were rejecting good lines (eval: 4 of Gemini's 5 name rejections).
+ */
+export function wrongNameAddressed(t: string, allowed: string[], mentioned = ''): boolean {
+  const ok = allowed.filter(Boolean).flatMap((n) => [n, ...n.split(/\s+/).filter((p) => p.length >= 2)]);
+  // a whole word of the draft (a particle may follow: "클로에랑"), never a cut-off name ("기소" of "기소하")
+  const words = mentioned.split(/[^가-힣]+/).filter(Boolean);
+  const inDraft = (who: string) => who.length >= 2 && words.some((w) => w === who || (w.startsWith(who) && PARTICLE_RE.test(w.slice(who.length))));
   for (const m of t.matchAll(SSI_RE)) {
     const who = m[1];
     if (SSI_WORDS.some((w) => (who + '씨').endsWith(w))) continue;
-    if (!allowed.some((n) => n && (who === n || who.endsWith(n)))) return true;
+    if (ok.some((n) => who === n || who.endsWith(n))) continue;
+    if (inDraft(who)) continue;
+    return true;
   }
   return false;
 }
+const PARTICLE_RE = /^(이랑|랑|하고|와|과|이|가|은|는|을|를|도|의|한테|에게|께|이도|이가)$/;
 
 /** romance words that must not be euphemised away (stems, so 사귄대/사귀는/사귀어 all count) */
 const ROMANCE_STEMS = ['사귀', '사귄', '연인', '고백', '데이트', '헤어', '짝사랑', '애인'];
@@ -83,8 +95,10 @@ export function cleanOutput(raw: string, kind: OutputKind, draft?: string, regis
   // No "must reuse the draft's words" rule: with a capable model the best rewrites
   // often change most of the wording (tested: it rejected 5 of 8 good EXAONE lines).
   if (draft && kind === 'line') {
+    // a very short draft ("맞아요 맞아요!") may become a natural full sentence: allow up to 60 characters
+    // before the "5× the draft" limit applies (eval: it rejected 4 good Gemini lines)
     const ratio = t.length / Math.max(1, draft.length);
-    if (ratio > 5 || (draft.length >= 12 && ratio < 0.3)) return null;
+    if (t.length > Math.max(draft.length * 5, 60) || (draft.length >= 12 && ratio < 0.3)) return null;
   }
   // romance words must survive the rewrite: models like to soften "사귄대" into "무슨 일 있는 거 아냐?"
   if (draft) {
@@ -100,7 +114,7 @@ export function cleanOutput(raw: string, kind: OutputKind, draft?: string, regis
   // anyone addressed as "○○ 씨" must be the listener or someone the draft already named
   if (names && (kind === 'line' || kind === 'monologue')) {
     const fromDraft = draft ? [...draft.matchAll(SSI_RE)].map((m) => m[1]) : [];
-    if (wrongNameAddressed(t, [...names, ...fromDraft])) return null;
+    if (wrongNameAddressed(t, [...names, ...fromDraft], draft ?? '')) return null;
   }
   const max = kind === 'line' ? 90 : kind === 'rumor' ? 70 : 420;
   if (t.length > max) {

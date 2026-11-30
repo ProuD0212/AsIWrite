@@ -1,0 +1,3485 @@
+{
+ "model": "Claude Opus 5.5 (Claude Code 세션, 블라인드)",
+ "scores": {
+  "c01": {
+   "A": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 1
+   },
+   "B": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   }
+  },
+  "c02": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   }
+  },
+  "c03": {
+   "A": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 1
+   },
+   "E": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c04": {
+   "A": {
+    "context": 4,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   }
+  },
+  "c05": {
+   "A": {
+    "context": 3,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 1
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c06": {
+   "A": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 1
+   },
+   "H": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c07": {
+   "A": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 1
+   },
+   "C": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c08": {
+   "A": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 1
+   },
+   "E": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c09": {
+   "A": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c10": {
+   "A": {
+    "context": 3,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c11": {
+   "A": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 2,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c12": {
+   "A": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c13": {
+   "A": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c14": {
+   "A": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   }
+  },
+  "c15": {
+   "A": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   }
+  },
+  "c16": {
+   "A": {
+    "context": 3,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c17": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c18": {
+   "A": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 5,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c19": {
+   "A": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c20": {
+   "A": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 1
+   },
+   "F": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 1
+   },
+   "G": {
+    "context": 1,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c21": {
+   "A": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c22": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c23": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   }
+  },
+  "c24": {
+   "A": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c25": {
+   "A": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c26": {
+   "A": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c27": {
+   "A": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c28": {
+   "A": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c29": {
+   "A": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c30": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c31": {
+   "A": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 5,
+    "fabricated": 1
+   },
+   "B": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 1,
+    "fabricated": 1
+   },
+   "C": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 1
+   },
+   "D": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 1
+   },
+   "E": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 1
+   },
+   "G": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 1
+   },
+   "H": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 2,
+    "fabricated": 0
+   }
+  },
+  "c32": {
+   "A": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c33": {
+   "A": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   }
+  },
+  "c34": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c35": {
+   "A": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c36": {
+   "A": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c37": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c38": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c39": {
+   "A": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 5,
+    "grammar": 4,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c40": {
+   "A": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c41": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c42": {
+   "A": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 1
+   },
+   "E": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   }
+  },
+  "c43": {
+   "A": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c44": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c45": {
+   "A": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 1
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c46": {
+   "A": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   }
+  },
+  "c47": {
+   "A": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c48": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 5,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c49": {
+   "A": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c50": {
+   "A": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c51": {
+   "A": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c52": {
+   "A": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   }
+  },
+  "c53": {
+   "A": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c54": {
+   "A": {
+    "context": 4,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c55": {
+   "A": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   }
+  },
+  "c56": {
+   "A": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c57": {
+   "A": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 3,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c58": {
+   "A": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 2,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   }
+  },
+  "c59": {
+   "A": {
+    "context": 3,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 3,
+    "grammar": 5,
+    "natural": 3,
+    "persona": 3,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 1,
+    "grammar": 4,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 2,
+    "grammar": 3,
+    "natural": 2,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 5,
+    "grammar": 5,
+    "natural": 5,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 2,
+    "grammar": 4,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   }
+  },
+  "c60": {
+   "A": {
+    "context": 1,
+    "grammar": 2,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "B": {
+    "context": 1,
+    "grammar": 3,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "C": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "D": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "E": {
+    "context": 4,
+    "grammar": 5,
+    "natural": 4,
+    "persona": 4,
+    "fabricated": 0
+   },
+   "F": {
+    "context": 1,
+    "grammar": 1,
+    "natural": 1,
+    "persona": 1,
+    "fabricated": 0
+   },
+   "G": {
+    "context": 4,
+    "grammar": 3,
+    "natural": 3,
+    "persona": 2,
+    "fabricated": 0
+   },
+   "H": {
+    "context": 4,
+    "grammar": 4,
+    "natural": 4,
+    "persona": 5,
+    "fabricated": 0
+   }
+  }
+ }
+}

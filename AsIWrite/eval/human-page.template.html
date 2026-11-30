@@ -1,0 +1,289 @@
+<title>대사 채점지</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style>
+/* 한 줄 기둥: 위에 안내와 진행률, 아래로 채점 카드가 이어지는 설문지 */
+:root {
+  --bg: #f3f5f8; --surface: #ffffff; --ink: #1a1f29; --muted: #5a6473; --line: #dce1e9;
+  --accent: #2b55c9; --accent-soft: #e7edfb; --accent-ink: #ffffff; --done: #1f7a4d; --warn: #a15c00;
+  --quote-bg: #f7f8fb;
+  --f-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --f-quote: "Gowun Batang", "AppleMyungjo", "Batang", serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11141a; --surface: #191d25; --ink: #e5e8ee; --muted: #9aa3b1; --line: #2a303b;
+  --accent: #86a2ff; --accent-soft: #1e2840; --accent-ink: #0f1420; --done: #5cc98f; --warn: #f0b35a;
+  --quote-bg: #1f242e; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11141a; --surface: #191d25; --ink: #e5e8ee; --muted: #9aa3b1; --line: #2a303b;
+  --accent: #86a2ff; --accent-soft: #1e2840; --accent-ink: #0f1420; --done: #5cc98f; --warn: #f0b35a;
+  --quote-bg: #1f242e; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px }
+.wrap { max-width: 760px; margin: 0 auto; display: grid; gap: 18px }
+header { padding-top: 28px; display: grid; gap: 10px }
+h1 { font-size: 1.6rem; margin: 0; letter-spacing: -0.01em; text-wrap: balance }
+.lead { margin: 0; color: var(--muted) }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 10px; display: flex; gap: 12px; align-items: center; border-bottom: 1px solid var(--line) }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+.track { flex: 1; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden }
+.fill { height: 100%; width: 0; background: var(--accent); transition: width .25s }
+.count { font-variant-numeric: tabular-nums; font-weight: 600; min-width: 6.5em; text-align: right }
+.status { font-size: .85rem; color: var(--muted) }
+.status.warn { color: var(--warn) }
+details.guide { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px }
+details.guide summary { cursor: pointer; font-weight: 600 }
+details.guide dl { margin: 10px 0 0; display: grid; gap: 8px }
+details.guide dt { font-weight: 600 }
+details.guide dd { margin: 0; color: var(--muted); font-size: .9rem }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: grid; gap: 14px; scroll-margin-top: 64px }
+.card.complete { border-color: color-mix(in srgb, var(--done) 55%, var(--line)) }
+.card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px }
+.num { font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; letter-spacing: .04em }
+.saved { font-size: .8rem; color: var(--muted) }
+.saved.ok { color: var(--done) }
+.who { display: grid; gap: 6px; min-width: 0 }
+.who .name { font-weight: 600 }
+.who .name span { font-weight: 400; color: var(--muted) }
+.chips { display: flex; flex-wrap: wrap; gap: 6px }
+.chip { font-size: .8rem; padding: 2px 8px; border-radius: 99px; background: var(--accent-soft); color: var(--ink) }
+.chip.reg { background: var(--accent); color: var(--accent-ink); font-weight: 600 }
+.meta { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; font-size: .88rem; margin: 0 }
+.meta dt { color: var(--muted) }
+.meta dd { margin: 0; min-width: 0 }
+.traits { margin: 0; padding-left: 1.1em; font-size: .88rem; color: var(--muted) }
+.talk { display: grid; gap: 6px; border-left: 2px solid var(--line); padding-left: 12px }
+.talk p { margin: 0; font-size: .92rem }
+.talk b { font-weight: 600 }
+.quote { font-family: var(--f-quote); font-size: 1.15rem; line-height: 1.55; background: var(--quote-bg); border-radius: 8px; padding: 12px 14px; margin: 0; overflow-wrap: anywhere }
+.quote-label { font-size: .78rem; color: var(--muted); letter-spacing: .06em; margin-bottom: -8px }
+fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 6px; min-width: 0 }
+legend { padding: 0; font-weight: 600; font-size: .92rem }
+legend small { font-weight: 400; color: var(--muted) }
+.scale { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px }
+.scale.two { grid-template-columns: repeat(2, 1fr); max-width: 280px }
+.opt input { position: absolute; opacity: 0; pointer-events: none }
+.opt span { display: grid; place-items: center; min-height: 40px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; font-variant-numeric: tabular-nums; font-weight: 500; user-select: none; transition: background .12s, border-color .12s }
+.opt span:hover { border-color: var(--accent) }
+.opt input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--accent-ink) }
+.opt input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px }
+.ends { display: flex; justify-content: space-between; font-size: .75rem; color: var(--muted) }
+footer { display: grid; gap: 10px; padding-top: 8px }
+button { font: inherit; padding: 10px 16px; border-radius: 8px; border: 1px solid var(--accent); background: var(--surface); color: var(--accent); font-weight: 600; cursor: pointer; justify-self: start }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+textarea { width: 100%; min-height: 120px; font: .8rem/1.4 ui-monospace, Consolas, monospace; background: var(--quote-bg); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 8px }
+@media (prefers-reduced-motion: reduce) { .fill, .opt span { transition: none } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>대사 채점지</h1>
+    <p class="lead">게임 속 인물이 상대에게 한 대사 16개를 읽고, 문맥을 보며 네 항목을 1~5점으로 골라 주세요. 누가 쓴 문장인지는 숨겨 두었어요. 고르는 즉시 저장돼요.</p>
+  </header>
+  <div class="bar" role="status">
+    <div class="track" aria-hidden="true"><div class="fill" id="fill"></div></div>
+    <div class="count" id="count">0 / 16 완료</div>
+  </div>
+  <p class="status" id="status">저장 기능을 연결하는 중…</p>
+  <details class="guide">
+    <summary>채점 기준 보기</summary>
+    <dl>
+      <dt>문맥 적합성</dt><dd>바로 앞 대화와 상황에 맞게 이어지나요? 질문을 받았으면 대답하나요? 5: 자연스럽게 이어지고 의도를 이룬다 · 3: 조금 어긋난다 · 1: 앞 말과 상관없다</dd>
+      <dt>문장 구조·문법</dt><dd>문법, 맞춤법, 조사·어미가 올바른가요? 5: 틀린 곳 없음 · 3: 한두 군데 어색 · 1: 문장이 성립하지 않거나 글자가 깨짐</dd>
+      <dt>자연스러움</dt><dd>실제 한국 사람이 그 상황에서 할 법한 말인가요? 5: 사람이 한 말 같다 · 3: 뜻은 통하지만 어색 · 1: 사람이 하지 않을 말</dd>
+      <dt>인물성</dt><dd>화자의 성격·기분·관계가 드러나고, 정해진 말투(존댓말/반말)를 지켰나요? 5: 이 인물다운 말 · 3: 누가 말해도 같은 말 · 1: 말투를 어겼거나 인물과 맞지 않음</dd>
+      <dt>지어냄</dt><dd>대사가 문맥에 없는 사실을 새로 만들어 냈으면 '있음'. 예: 문맥에 없는 고양이 이름("까망이랑 놀았어요"), 없던 일("저번에 같이 낚시 갔잖아요"). 화자 특성·애착 물건·앞 대화에 나온 내용, '들은 소문을 전한다'일 때의 소문 내용, 감정·의견은 '없음'. 애매하면 '없음'.</dd>
+    </dl>
+  </details>
+  <main id="cards" class="wrap" style="gap:18px"></main>
+  <footer>
+    <p class="status">저장이 안 될 때만: 아래 버튼으로 결과를 복사해 대화창에 붙여 주세요.</p>
+    <button type="button" id="copy">결과 복사</button>
+    <textarea id="out" readonly hidden aria-label="채점 결과"></textarea>
+  </footer>
+</div>
+
+<script>
+const DATA = /*DATA*/[];
+const CRIT = [
+  ['context', '문맥 적합성', '앞 말·상황에 맞나'],
+  ['grammar', '문장 구조·문법', '문법·맞춤법'],
+  ['natural', '자연스러움', '사람이 할 법한 말인가'],
+  ['persona', '인물성', '성격·관계·말투'],
+];
+const state = {};
+for (const d of DATA) state[d.n] = {};
+const $ = (s, el = document) => el.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+function parseContext(ctx) {
+  const out = { speaker: null, rows: [], talk: [] };
+  let inTalk = false;
+  for (const line of ctx.split('\n')) {
+    if (line === '[지금까지 대화]') { inTalk = true; continue; }
+    const m = line.match(/^\[([^\]]+)\]\s*(.*)$/);
+    if (m && !inTalk) {
+      if (m[1] === '화자') out.speaker = parseSpeaker(m[2]);
+      else out.rows.push([m[1], m[2]]);
+    } else if (inTalk && line.trim()) {
+      const i = line.indexOf(': ');
+      out.talk.push(i > 0 ? [line.slice(0, i), line.slice(i + 2)] : ['', line]);
+    }
+  }
+  return out;
+}
+function parseSpeaker(s) {
+  const parts = s.split(' / ');
+  const sp = { name: parts[0], job: parts[1] || '', persona: '', mood: '', traits: [], treasure: '' };
+  let cur = null;
+  for (const p of parts.slice(2)) {
+    if (p.startsWith('성격: ')) { sp.persona = p.slice(4); cur = null; }
+    else if (p.startsWith('지금 기분: ')) { sp.mood = p.slice(7); cur = null; }
+    else if (p.startsWith('특성: ')) { sp.traits.push(p.slice(4)); cur = 'traits'; }
+    else if (p.startsWith('애착 물건: ')) { sp.treasure = p.slice(7); cur = null; }
+    else if (cur === 'traits') sp.traits.push(p);
+  }
+  return sp;
+}
+
+function card(d, i) {
+  const c = parseContext(d.context);
+  const art = el('article', 'card'); art.id = d.n;
+  const head = el('div', 'card-head');
+  head.append(el('span', 'num', `${i + 1} / ${DATA.length}`));
+  const saved = el('span', 'saved', ''); saved.id = `saved-${d.n}`; head.append(saved);
+  art.append(head);
+  if (c.speaker) {
+    const who = el('div', 'who');
+    const nm = el('div', 'name', c.speaker.name + ' '); nm.append(el('span', '', c.speaker.job)); who.append(nm);
+    const chips = el('div', 'chips');
+    if (c.speaker.persona) chips.append(el('span', 'chip', '성격 ' + c.speaker.persona));
+    if (c.speaker.mood) chips.append(el('span', 'chip', '기분 ' + c.speaker.mood));
+    who.append(chips);
+    if (c.speaker.traits.length) { const ul = el('ul', 'traits'); for (const t of c.speaker.traits) ul.append(el('li', '', t)); who.append(ul); }
+    art.append(who);
+  }
+  const dl = el('dl', 'meta');
+  for (const [k, v] of c.rows) {
+    dl.append(el('dt', '', k));
+    const dd = el('dd', '');
+    if (k === '말투') dd.append(el('span', 'chip reg', v)); else dd.textContent = v;
+    dl.append(dd);
+  }
+  art.append(dl);
+  if (c.talk.length) {
+    const talk = el('div', 'talk');
+    for (const [who, t] of c.talk) { const p = el('p', ''); if (who) { p.append(el('b', '', who + ': ')); } p.append(document.createTextNode(t)); talk.append(p); }
+    art.append(talk);
+  }
+  art.append(el('div', 'quote-label', '평가할 대사'));
+  art.append(el('blockquote', 'quote', d.text));
+  for (const [k, label, hint] of CRIT) {
+    const fs = el('fieldset', '');
+    const lg = el('legend', '', label + ' '); lg.append(el('small', '', hint)); fs.append(lg);
+    const sc = el('div', 'scale');
+    for (let v = 1; v <= 5; v++) {
+      const lab = el('label', 'opt');
+      const inp = document.createElement('input'); inp.type = 'radio'; inp.name = `${d.n}-${k}`; inp.id = `${d.n}-${k}-${v}`; inp.value = String(v);
+      inp.addEventListener('change', () => choose(d.n, k, v));
+      lab.append(inp, el('span', '', String(v)));
+      sc.append(lab);
+    }
+    fs.append(sc);
+    const ends = el('div', 'ends'); ends.append(el('span', '', '1 나쁨'), el('span', '', '5 좋음')); fs.append(ends);
+    art.append(fs);
+  }
+  const fs = el('fieldset', '');
+  fs.append(el('legend', '', '지어냄 (문맥에 없는 이름·사건)'));
+  const sc = el('div', 'scale two');
+  for (const [v, t] of [[0, '없음'], [1, '있음']]) {
+    const lab = el('label', 'opt');
+    const inp = document.createElement('input'); inp.type = 'radio'; inp.name = `${d.n}-fabricated`; inp.id = `${d.n}-fabricated-${v}`; inp.value = String(v);
+    inp.addEventListener('change', () => choose(d.n, 'fabricated', v));
+    lab.append(inp, el('span', '', t));
+    sc.append(lab);
+  }
+  fs.append(sc); art.append(fs);
+  return art;
+}
+
+const cards = $('#cards');
+DATA.forEach((d, i) => cards.append(card(d, i)));
+
+const complete = (n) => CRIT.every(([k]) => state[n][k]) && state[n].fabricated !== undefined;
+function progress() {
+  const done = DATA.filter((d) => complete(d.n)).length;
+  $('#count').textContent = `${done} / ${DATA.length} 완료`;
+  $('#fill').style.width = `${(done / DATA.length) * 100}%`;
+  for (const d of DATA) document.getElementById(d.n).classList.toggle('complete', complete(d.n));
+}
+function setChecked(n) {
+  for (const [k, v] of Object.entries(state[n])) {
+    const inp = document.getElementById(`${n}-${k}-${v}`);
+    if (inp) inp.checked = true;
+  }
+}
+
+// 저장: db가 있으면 문장마다 문서 하나, 없으면 이 브라우저에만 (결과 복사로 전달)
+let db = null;
+const chain = {};
+function save(n) {
+  try { localStorage.setItem('ratings', JSON.stringify(state)); } catch {}
+  const badge = document.getElementById(`saved-${n}`);
+  if (!db) { badge.textContent = ''; return; }
+  badge.textContent = '저장 중…'; badge.className = 'saved';
+  const body = { ...state[n], savedAt: Date.now() };
+  chain[n] = (chain[n] || Promise.resolve()).then(() => db.doc('ratings/' + n).set(body)).then(
+    () => { badge.textContent = '저장됨'; badge.className = 'saved ok'; },
+    () => { badge.textContent = '저장 실패 — 다시 골라 주세요'; badge.className = 'saved'; },
+  );
+}
+function choose(n, k, v) {
+  state[n][k] = v;
+  progress();
+  save(n);
+}
+
+try {
+  const local = JSON.parse(localStorage.getItem('ratings') || 'null');
+  if (local) for (const d of DATA) if (local[d.n]) { state[d.n] = local[d.n]; setChecked(d.n); }
+} catch {}
+progress();
+
+(async () => {
+  const status = $('#status');
+  const c = window.claude;
+  let timer;
+  try {
+    const got = c && c.use ? await c.use('db') : null;
+    if (!got) throw new Error('none');
+    db = got;
+    timer = setTimeout(() => { status.textContent = '저장된 점수를 불러오지 못했어요. 새로 고르는 점수는 저장돼요.'; }, 10000);
+    const snap = await db.collection('ratings').get();
+    clearTimeout(timer);
+    for (const doc of snap.docs) {
+      const v = doc.data();
+      if (!v || !state[doc.id]) continue;
+      const { savedAt, ...rest } = v;
+      state[doc.id] = { ...rest, ...state[doc.id] };
+      setChecked(doc.id);
+      const b = document.getElementById(`saved-${doc.id}`); if (b) { b.textContent = '저장됨'; b.className = 'saved ok'; }
+    }
+    progress();
+    status.textContent = '고르는 즉시 저장돼요. 다 끝나면 창을 닫아도 돼요.';
+  } catch {
+    clearTimeout(timer);
+    status.textContent = '이 화면에서는 자동 저장을 쓸 수 없어요. 다 고른 뒤 맨 아래 "결과 복사"를 눌러 대화창에 붙여 주세요.';
+    status.className = 'status warn';
+  }
+})();
+
+$('#copy').addEventListener('click', async () => {
+  const text = JSON.stringify(state);
+  const out = $('#out'); out.value = text; out.hidden = false;
+  try { await navigator.clipboard.writeText(text); $('#copy').textContent = '복사했어요'; }
+  catch { out.focus(); out.select(); $('#copy').textContent = '아래 글을 직접 복사해 주세요'; }
+});
+</script>

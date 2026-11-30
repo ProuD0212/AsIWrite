@@ -1,0 +1,614 @@
+{
+ "conditions": [
+  "template",
+  "exaone",
+  "gemini",
+  "gemma3",
+  "gemma4",
+  "groq",
+  "qwen25",
+  "qwen35"
+ ],
+ "key": {
+  "c01": {
+   "A": "exaone",
+   "B": "gemma3",
+   "C": "gemini",
+   "D": "qwen25",
+   "E": "groq",
+   "F": "gemma4",
+   "G": "template",
+   "H": "qwen35"
+  },
+  "c02": {
+   "A": "gemma4",
+   "B": "qwen25",
+   "C": "template",
+   "D": "groq",
+   "E": "gemini",
+   "F": "exaone",
+   "G": "gemma3",
+   "H": "qwen35"
+  },
+  "c03": {
+   "A": "qwen35",
+   "B": "exaone",
+   "C": "groq",
+   "D": "qwen25",
+   "E": "template",
+   "F": "gemma3",
+   "G": "gemini",
+   "H": "gemma4"
+  },
+  "c04": {
+   "A": "gemma4",
+   "B": "qwen25",
+   "C": "qwen35",
+   "D": "groq",
+   "E": "exaone",
+   "F": "gemini",
+   "G": "gemma3",
+   "H": "template"
+  },
+  "c05": {
+   "A": "gemma3",
+   "B": "gemini",
+   "C": "groq",
+   "D": "qwen35",
+   "E": "exaone",
+   "F": "gemma4",
+   "G": "template",
+   "H": "qwen25"
+  },
+  "c06": {
+   "A": "gemma3",
+   "B": "template",
+   "C": "gemini",
+   "D": "gemma4",
+   "E": "qwen25",
+   "F": "exaone",
+   "G": "qwen35",
+   "H": "groq"
+  },
+  "c07": {
+   "A": "template",
+   "B": "gemma3",
+   "C": "groq",
+   "D": "gemini",
+   "E": "qwen25",
+   "F": "qwen35",
+   "G": "gemma4",
+   "H": "exaone"
+  },
+  "c08": {
+   "A": "qwen25",
+   "B": "template",
+   "C": "gemini",
+   "D": "exaone",
+   "E": "qwen35",
+   "F": "gemma4",
+   "G": "gemma3",
+   "H": "groq"
+  },
+  "c09": {
+   "A": "exaone",
+   "B": "template",
+   "C": "gemini",
+   "D": "groq",
+   "E": "gemma3",
+   "F": "qwen25",
+   "G": "gemma4",
+   "H": "qwen35"
+  },
+  "c10": {
+   "A": "qwen35",
+   "B": "gemma3",
+   "C": "gemma4",
+   "D": "gemini",
+   "E": "groq",
+   "F": "template",
+   "G": "qwen25",
+   "H": "exaone"
+  },
+  "c11": {
+   "A": "template",
+   "B": "gemma4",
+   "C": "exaone",
+   "D": "groq",
+   "E": "gemma3",
+   "F": "qwen35",
+   "G": "gemini",
+   "H": "qwen25"
+  },
+  "c12": {
+   "A": "template",
+   "B": "qwen35",
+   "C": "gemma4",
+   "D": "gemini",
+   "E": "qwen25",
+   "F": "exaone",
+   "G": "gemma3",
+   "H": "groq"
+  },
+  "c13": {
+   "A": "gemma4",
+   "B": "gemma3",
+   "C": "template",
+   "D": "qwen35",
+   "E": "gemini",
+   "F": "groq",
+   "G": "exaone",
+   "H": "qwen25"
+  },
+  "c14": {
+   "A": "groq",
+   "B": "exaone",
+   "C": "qwen35",
+   "D": "template",
+   "E": "qwen25",
+   "F": "gemma4",
+   "G": "gemini",
+   "H": "gemma3"
+  },
+  "c15": {
+   "A": "qwen25",
+   "B": "exaone",
+   "C": "qwen35",
+   "D": "groq",
+   "E": "gemma4",
+   "F": "gemini",
+   "G": "gemma3",
+   "H": "template"
+  },
+  "c16": {
+   "A": "exaone",
+   "B": "gemma4",
+   "C": "qwen35",
+   "D": "template",
+   "E": "groq",
+   "F": "gemma3",
+   "G": "gemini",
+   "H": "qwen25"
+  },
+  "c17": {
+   "A": "gemma4",
+   "B": "template",
+   "C": "exaone",
+   "D": "qwen25",
+   "E": "gemini",
+   "F": "qwen35",
+   "G": "gemma3",
+   "H": "groq"
+  },
+  "c18": {
+   "A": "gemma4",
+   "B": "gemma3",
+   "C": "qwen25",
+   "D": "template",
+   "E": "gemini",
+   "F": "groq",
+   "G": "exaone",
+   "H": "qwen35"
+  },
+  "c19": {
+   "A": "gemma3",
+   "B": "groq",
+   "C": "exaone",
+   "D": "template",
+   "E": "gemini",
+   "F": "qwen35",
+   "G": "gemma4",
+   "H": "qwen25"
+  },
+  "c20": {
+   "A": "exaone",
+   "B": "groq",
+   "C": "gemini",
+   "D": "qwen25",
+   "E": "gemma3",
+   "F": "gemma4",
+   "G": "template",
+   "H": "qwen35"
+  },
+  "c21": {
+   "A": "groq",
+   "B": "template",
+   "C": "gemma3",
+   "D": "exaone",
+   "E": "gemini",
+   "F": "gemma4",
+   "G": "qwen35",
+   "H": "qwen25"
+  },
+  "c22": {
+   "A": "groq",
+   "B": "gemma4",
+   "C": "gemini",
+   "D": "gemma3",
+   "E": "exaone",
+   "F": "qwen35",
+   "G": "template",
+   "H": "qwen25"
+  },
+  "c23": {
+   "A": "gemini",
+   "B": "exaone",
+   "C": "groq",
+   "D": "gemma3",
+   "E": "template",
+   "F": "qwen25",
+   "G": "gemma4",
+   "H": "qwen35"
+  },
+  "c24": {
+   "A": "gemini",
+   "B": "qwen35",
+   "C": "gemma3",
+   "D": "groq",
+   "E": "exaone",
+   "F": "gemma4",
+   "G": "qwen25",
+   "H": "template"
+  },
+  "c25": {
+   "A": "template",
+   "B": "qwen25",
+   "C": "gemma3",
+   "D": "qwen35",
+   "E": "gemini",
+   "F": "groq",
+   "G": "gemma4",
+   "H": "exaone"
+  },
+  "c26": {
+   "A": "exaone",
+   "B": "groq",
+   "C": "qwen35",
+   "D": "gemini",
+   "E": "gemma3",
+   "F": "template",
+   "G": "qwen25",
+   "H": "gemma4"
+  },
+  "c27": {
+   "A": "qwen25",
+   "B": "groq",
+   "C": "qwen35",
+   "D": "gemini",
+   "E": "exaone",
+   "F": "gemma3",
+   "G": "template",
+   "H": "gemma4"
+  },
+  "c28": {
+   "A": "gemma4",
+   "B": "template",
+   "C": "qwen25",
+   "D": "gemma3",
+   "E": "groq",
+   "F": "qwen35",
+   "G": "exaone",
+   "H": "gemini"
+  },
+  "c29": {
+   "A": "template",
+   "B": "groq",
+   "C": "exaone",
+   "D": "qwen35",
+   "E": "gemma3",
+   "F": "qwen25",
+   "G": "gemma4",
+   "H": "gemini"
+  },
+  "c30": {
+   "A": "template",
+   "B": "gemma3",
+   "C": "exaone",
+   "D": "gemini",
+   "E": "groq",
+   "F": "qwen35",
+   "G": "gemma4",
+   "H": "qwen25"
+  },
+  "c31": {
+   "A": "gemini",
+   "B": "groq",
+   "C": "qwen35",
+   "D": "gemma3",
+   "E": "qwen25",
+   "F": "template",
+   "G": "exaone",
+   "H": "gemma4"
+  },
+  "c32": {
+   "A": "gemini",
+   "B": "qwen25",
+   "C": "groq",
+   "D": "exaone",
+   "E": "qwen35",
+   "F": "template",
+   "G": "gemma3",
+   "H": "gemma4"
+  },
+  "c33": {
+   "A": "exaone",
+   "B": "groq",
+   "C": "qwen25",
+   "D": "gemma4",
+   "E": "template",
+   "F": "qwen35",
+   "G": "gemini",
+   "H": "gemma3"
+  },
+  "c34": {
+   "A": "gemini",
+   "B": "gemma4",
+   "C": "groq",
+   "D": "gemma3",
+   "E": "template",
+   "F": "exaone",
+   "G": "qwen35",
+   "H": "qwen25"
+  },
+  "c35": {
+   "A": "gemma3",
+   "B": "gemma4",
+   "C": "qwen35",
+   "D": "exaone",
+   "E": "groq",
+   "F": "gemini",
+   "G": "template",
+   "H": "qwen25"
+  },
+  "c36": {
+   "A": "groq",
+   "B": "qwen35",
+   "C": "gemini",
+   "D": "gemma4",
+   "E": "template",
+   "F": "qwen25",
+   "G": "gemma3",
+   "H": "exaone"
+  },
+  "c37": {
+   "A": "gemini",
+   "B": "groq",
+   "C": "qwen25",
+   "D": "qwen35",
+   "E": "exaone",
+   "F": "gemma3",
+   "G": "gemma4",
+   "H": "template"
+  },
+  "c38": {
+   "A": "groq",
+   "B": "gemma3",
+   "C": "template",
+   "D": "gemma4",
+   "E": "gemini",
+   "F": "qwen25",
+   "G": "qwen35",
+   "H": "exaone"
+  },
+  "c39": {
+   "A": "exaone",
+   "B": "qwen35",
+   "C": "qwen25",
+   "D": "template",
+   "E": "groq",
+   "F": "gemma3",
+   "G": "gemma4",
+   "H": "gemini"
+  },
+  "c40": {
+   "A": "gemini",
+   "B": "qwen35",
+   "C": "gemma3",
+   "D": "exaone",
+   "E": "qwen25",
+   "F": "groq",
+   "G": "template",
+   "H": "gemma4"
+  },
+  "c41": {
+   "A": "groq",
+   "B": "qwen35",
+   "C": "qwen25",
+   "D": "gemini",
+   "E": "gemma4",
+   "F": "template",
+   "G": "gemma3",
+   "H": "exaone"
+  },
+  "c42": {
+   "A": "gemma4",
+   "B": "qwen25",
+   "C": "qwen35",
+   "D": "exaone",
+   "E": "groq",
+   "F": "template",
+   "G": "gemini",
+   "H": "gemma3"
+  },
+  "c43": {
+   "A": "exaone",
+   "B": "gemma4",
+   "C": "template",
+   "D": "gemma3",
+   "E": "qwen25",
+   "F": "qwen35",
+   "G": "gemini",
+   "H": "groq"
+  },
+  "c44": {
+   "A": "groq",
+   "B": "gemini",
+   "C": "gemma4",
+   "D": "qwen25",
+   "E": "exaone",
+   "F": "gemma3",
+   "G": "template",
+   "H": "qwen35"
+  },
+  "c45": {
+   "A": "gemini",
+   "B": "qwen35",
+   "C": "template",
+   "D": "exaone",
+   "E": "gemma4",
+   "F": "groq",
+   "G": "gemma3",
+   "H": "qwen25"
+  },
+  "c46": {
+   "A": "qwen25",
+   "B": "template",
+   "C": "exaone",
+   "D": "groq",
+   "E": "gemma4",
+   "F": "qwen35",
+   "G": "gemini",
+   "H": "gemma3"
+  },
+  "c47": {
+   "A": "qwen25",
+   "B": "gemma3",
+   "C": "gemini",
+   "D": "template",
+   "E": "exaone",
+   "F": "groq",
+   "G": "qwen35",
+   "H": "gemma4"
+  },
+  "c48": {
+   "A": "template",
+   "B": "groq",
+   "C": "gemini",
+   "D": "exaone",
+   "E": "gemma3",
+   "F": "qwen35",
+   "G": "qwen25",
+   "H": "gemma4"
+  },
+  "c49": {
+   "A": "qwen25",
+   "B": "gemma4",
+   "C": "qwen35",
+   "D": "gemma3",
+   "E": "exaone",
+   "F": "template",
+   "G": "gemini",
+   "H": "groq"
+  },
+  "c50": {
+   "A": "template",
+   "B": "exaone",
+   "C": "gemini",
+   "D": "qwen35",
+   "E": "gemma4",
+   "F": "gemma3",
+   "G": "groq",
+   "H": "qwen25"
+  },
+  "c51": {
+   "A": "gemma4",
+   "B": "gemini",
+   "C": "template",
+   "D": "groq",
+   "E": "qwen35",
+   "F": "exaone",
+   "G": "gemma3",
+   "H": "qwen25"
+  },
+  "c52": {
+   "A": "gemma3",
+   "B": "qwen35",
+   "C": "gemma4",
+   "D": "groq",
+   "E": "exaone",
+   "F": "template",
+   "G": "gemini",
+   "H": "qwen25"
+  },
+  "c53": {
+   "A": "template",
+   "B": "gemini",
+   "C": "groq",
+   "D": "gemma4",
+   "E": "qwen25",
+   "F": "gemma3",
+   "G": "qwen35",
+   "H": "exaone"
+  },
+  "c54": {
+   "A": "gemma4",
+   "B": "qwen35",
+   "C": "groq",
+   "D": "qwen25",
+   "E": "exaone",
+   "F": "gemini",
+   "G": "gemma3",
+   "H": "template"
+  },
+  "c55": {
+   "A": "exaone",
+   "B": "qwen25",
+   "C": "template",
+   "D": "qwen35",
+   "E": "groq",
+   "F": "gemma4",
+   "G": "gemma3",
+   "H": "gemini"
+  },
+  "c56": {
+   "A": "gemma3",
+   "B": "gemma4",
+   "C": "qwen25",
+   "D": "exaone",
+   "E": "qwen35",
+   "F": "gemini",
+   "G": "groq",
+   "H": "template"
+  },
+  "c57": {
+   "A": "gemini",
+   "B": "qwen25",
+   "C": "exaone",
+   "D": "groq",
+   "E": "qwen35",
+   "F": "gemma3",
+   "G": "gemma4",
+   "H": "template"
+  },
+  "c58": {
+   "A": "exaone",
+   "B": "template",
+   "C": "gemma4",
+   "D": "gemini",
+   "E": "groq",
+   "F": "qwen35",
+   "G": "qwen25",
+   "H": "gemma3"
+  },
+  "c59": {
+   "A": "groq",
+   "B": "qwen25",
+   "C": "template",
+   "D": "qwen35",
+   "E": "exaone",
+   "F": "gemma3",
+   "G": "gemini",
+   "H": "gemma4"
+  },
+  "c60": {
+   "A": "gemma3",
+   "B": "qwen35",
+   "C": "gemini",
+   "D": "groq",
+   "E": "gemma4",
+   "F": "qwen25",
+   "G": "template",
+   "H": "exaone"
+  }
+ }
+}
