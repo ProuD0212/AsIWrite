@@ -4,7 +4,7 @@ import { relayStats } from '../ai/relayHost';
 type Status = { on: boolean; port?: number; urls?: string[]; error?: string };
 
 /**
- * 🌐 다른 PC에서 접속 (임시) — asks the local dev/preview server (server/lanShare.ts) to open a LAN port.
+ * 🌐 다른 PC에서 접속 (임시) — asks the local dev/preview server (lanShare.ts) to open a LAN port.
  * Each PC runs its own world in its own browser; this only serves the game.
  */
 export function SharePanel() {

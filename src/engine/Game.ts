@@ -78,6 +78,7 @@ export class Game {
   private listeners = new Set<() => void>();
   private version = 0;
   private notifyAcc = 0;
+  private drawErrorShown = false;
   /** an inspector tab the UI should switch to (e.g. after talking to a Will from the chat bar) */
   requestTab: string | null = null;
   private keys = new Set<string>();
@@ -170,7 +171,17 @@ export class Game {
           ? { resize: this.resizeDrag, hover: this.hoverTile, size: this.brushSize, valid: this.resizeDrag ? this.resizeValid(this.resizeDrag) : true, line: this.linePreview }
           : null;
         this.renderer.ghost = this.ghostView();
-        this.renderer.render(this.world, this.t);
+        // a drawing error must never stop the game loop (it did: the next frame was never scheduled)
+        try {
+          this.renderer.render(this.world, this.t);
+        } catch (e) {
+          if (!this.drawErrorShown) {
+            console.error('[게임] 화면 그리기 오류 — 게임은 계속 돌아가요', e);
+            // tell the player too, so the message can be reported without opening the developer tools
+            this.toast({ ok: false, message: `⚠ 화면 그리기 오류: ${String((e as Error)?.message ?? e).slice(0, 120)} (게임은 계속 돌아가요 — 이 문구를 알려 주세요)` });
+          }
+          this.drawErrorShown = true;
+        }
       }
       this.frameMs = this.frameMs * 0.9 + (performance.now() - t0) * 0.1;
       this.notifyAcc += dtReal;
@@ -1128,6 +1139,12 @@ export class Game {
           case 'RESUME':
             this.paused = false;
             return { ok: true, message: '▶ 시간이 다시 흐릅니다.' };
+          case 'GRID': {
+            if (!this.renderer) return { ok: false, message: '화면이 아직 준비되지 않았어요.' };
+            const on = cmd.value === 'on' ? true : cmd.value === 'off' ? false : !this.renderer.showGrid;
+            this.renderer.setGrid(on);
+            return { ok: true, message: on ? '▦ 격자를 켰어요 (Shift V로 끄기)' : '격자를 껐어요' };
+          }
           case 'SPEED': {
             this.speed = Math.max(0.25, Math.min(10, Number(cmd.value) || 1));
             this.paused = false;

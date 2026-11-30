@@ -1,4 +1,4 @@
-// Playing from another PC through the share server (server/lanShare.ts):
+// Playing from another PC through the share server (lanShare.ts):
 // by default the AI runs on the server PC (its GPU), not in this browser. Players can switch to
 // "내 브라우저" in the settings. On the server PC itself nothing here is used.
 
