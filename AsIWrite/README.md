@@ -62,7 +62,7 @@ npm run build      # 타입 검사 + 빌드
 npm run release    # 게임 묶음 zip → release/, SHA-256을 launcher/runtime.lock 에 기록
 ```
 
-배포: `npm run release` → 출력된 `gh release create …`로 zip을 GitHub Release에 올림 → `launcher/runtime.lock` 커밋 → `npm run deploy -- --push`.
+배포: `npm run release`(zip + runtime.lock) → runtime.lock 커밋 → `npm run deploy -- --push`(새 main 커밋에 태그 → zip을 GitHub Release로 → 받아지는지 확인 → main 올림). gh 로그인이 필요해요.
 `main` 브랜치는 플레이어용 배포본이라 런처와 [`deploy/README.md`](deploy/README.md)만 들어가요(소스·시험·설정 파일 없음). 소스에서 빌드하는 대체 경로는 소스가 있는 이 폴더에서만 동작해요.
 
 ```

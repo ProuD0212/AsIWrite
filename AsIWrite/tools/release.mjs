@@ -71,5 +71,4 @@ set('GAME_SHA256', sha);
 fs.writeFileSync(lockFile, lock);
 const mb = (fs.statSync(zip).size / 1048576).toFixed(1);
 console.log(`\n✔ ${path.relative(root, zip)} (${mb} MB)\n  SHA-256 ${sha}\n  runtime.lock 갱신됨.\n`);
-console.log(`올리기:  gh release create game-v${version} "${path.relative(root, zip)}" --target main --title "게임 묶음 ${version}" --notes "AsIWrite Launcher 가 자동으로 받는 게임 파일"`);
-console.log('그다음 launcher/runtime.lock 을 커밋하세요.');
+console.log('다음: launcher/runtime.lock 을 dev 에 커밋한 뒤 npm run deploy -- --push (태그 · 릴리스 · main 을 순서대로 올려요).');
