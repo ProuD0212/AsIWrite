@@ -9,7 +9,8 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "test": "node tests/run.mjs",
-    "release": "node tools/release.mjs"
+    "release": "node tools/release.mjs",
+    "deploy": "node tools/deploy.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2",

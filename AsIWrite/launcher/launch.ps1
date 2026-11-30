@@ -2,7 +2,7 @@
 #
 # 필요한 것은 전부 이 폴더의 .runtime 안에만 설치해요 — 컴퓨터의 다른 곳은 건드리지 않아요.
 #   · Node.js (버전 고정, 공식 SHA-256 확인)        .runtime\node-v…
-#   · 게임 묶음 (GitHub Release, SHA-256 확인)       .runtime\game-…   ← 없으면 소스에서 직접 빌드
+#   · 게임 묶음 (GitHub Release, SHA-256 확인)       .runtime\game-…   ← 못 받으면 (소스가 있을 때만) 소스에서 직접 빌드
 #   · 브라우저 프로필 (AI 모델·저장 파일·설정)        .runtime\browser   (엣지/크롬을 전용 프로필로 엶)
 #   · (엣지·크롬이 없을 때만) 휴대용 크롬              .runtime\chrome-…
 # 지우려면 launcher\Uninstall.bat 을 실행하거나 .runtime 폴더를 지우면 돼요.
@@ -30,6 +30,9 @@ $GameV = Lock 'GAME_VERSION'
 $GameUrl = if ($env:ASIWRITE_GAME_URL) { $env:ASIWRITE_GAME_URL } else { Lock 'GAME_URL' }
 $GameSha = Lock 'GAME_SHA256'
 $FromSrc = -not ($GameV -and $GameUrl -and $GameSha)
+# 배포본(main)에는 런처만 있어요. 소스에서 빌드하는 건 소스가 함께 있을 때(개발용 저장소)만.
+$HasSrc = Test-Path (Join-Path $Root 'package.json')
+if ($FromSrc -and -not $HasSrc) { Fail 'launcher\runtime.lock 에 게임 묶음 정보(GAME_*)가 없어요. 저장소를 다시 받아 주세요.' }
 $GameDir = if ($FromSrc) { Join-Path $RT 'game-src' } else { Join-Path $RT "game-$GameV" }
 
 function SrcChanged {
@@ -115,6 +118,8 @@ elseif (-not (Test-Path (Join-Path $GameDir 'server.mjs'))) {
   if (Download $GameUrl $z $GameSha) {
     Expand-Archive -Force $z -DestinationPath $GameDir
     Remove-Item $z
+  } elseif (-not $HasSrc) {
+    Fail '게임 묶음을 받지 못했어요. 인터넷 연결을 확인하고 다시 실행해 주세요.'
   } else {
     Write-Host '  게임 묶음을 받지 못해 소스에서 직접 빌드할게요.'
     $script:GameDir = Join-Path $RT 'game-src'

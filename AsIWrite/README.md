@@ -62,13 +62,15 @@ npm run build      # 타입 검사 + 빌드
 npm run release    # 게임 묶음 zip → release/, SHA-256을 launcher/runtime.lock 에 기록
 ```
 
-배포: `npm run release` → 출력된 `gh release create …`로 zip을 GitHub Release에 올림 → `launcher/runtime.lock` 커밋.
+배포: `npm run release` → 출력된 `gh release create …`로 zip을 GitHub Release에 올림 → `launcher/runtime.lock` 커밋 → `npm run deploy -- --push`.
+`main` 브랜치는 플레이어용 배포본이라 런처와 [`deploy/README.md`](deploy/README.md)만 들어가요(소스·시험·설정 파일 없음). 소스에서 빌드하는 대체 경로는 소스가 있는 이 폴더에서만 동작해요.
 
 ```
 AsIWrite Launcher.bat / .command   런처 (더블클릭)
 launcher/       런처 본체(launch.ps1 · launch.sh), runtime.lock(버전·해시), Uninstall
 server/         독립 게임 서버(game-server.ts) · 다른 PC 접속 · AI 중계(lanShare.ts)
-tools/          release.mjs (게임 묶음 만들기)
+tools/          release.mjs (게임 묶음 만들기) · deploy.mjs (main 배포본 만들기)
+deploy/         main 에 들어가는 플레이어용 README · .gitignore
 src/
   engine/       시뮬레이션: World(상태·업데이트), world/(행동·일과·대화·의뢰·관계·연애·그룹·소문·사건·맵 편집),
                 TileMap · 특성 해석 · 소문 · 저장 · Game(조작)
