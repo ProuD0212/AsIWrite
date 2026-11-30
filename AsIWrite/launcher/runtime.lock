@@ -11,9 +11,9 @@ NODE_SHA256_linux-arm64=80a330b35415382878df18d41afbd106ea89bfb3be0087d6608e289a
 NODE_SHA256_win-x64=e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f1f7
 NODE_SHA256_win-arm64=181ebe431b90787113a9e4fc80d38ce86d37888a353a0386de44d2872e48cb97
 
-GAME_VERSION=2026.11.26
-GAME_URL=https://github.com/ProuD0212/AsIWrite/releases/download/game-v2026.11.26/asiwrite-game-2026.11.26.zip
-GAME_SHA256=82dc863db15277e020622d76ee3a6b9a5561605e70e297bc5184d57f7c097f10
+GAME_VERSION=2026.11.30
+GAME_URL=https://github.com/ProuD0212/AsIWrite/releases/download/game-v2026.11.30/asiwrite-game-2026.11.30.zip
+GAME_SHA256=ac30a78237a0ccd9143f0d65dceb8788ba81201886fbb8e2b6cdf110ea7dcd45
 
 # 크롬·엣지가 없을 때만 (물어보고) 받는 휴대용 크롬 — Chrome for Testing. 해시는 받은 파일로 직접 계산한 값.
 CHROME_VERSION=158.0.8127.88
