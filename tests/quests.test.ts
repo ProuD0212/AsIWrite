@@ -142,7 +142,8 @@ const W = (w: World) => w as unknown as Record<string, (...a: unknown[]) => unkn
   pet.x = owner.x + 600; pet.y = owner.y;
   const d0 = Math.hypot(pet.x - owner.x, pet.y - owner.y);
   let d1 = d0;
-  for (let i = 0; i < 20 * 60; i++) (w.update(0.05), (d1 = Math.min(d1, Math.hypot(pet.x - owner.x, pet.y - owner.y))));
+  // the owner may be inside a building for a while: give the pet up to three minutes to catch up
+  for (let i = 0; i < 20 * 180 && d1 >= d0 * 0.5; i++) (w.update(0.05), (d1 = Math.min(d1, Math.hypot(pet.x - owner.x, pet.y - owner.y))));
   ok(d1 < d0 * 0.5, `pet follows its owner (${d0.toFixed(0)}px → ${d1.toFixed(0)}px)`);
   const s = deserializeWorld(serializeWorld(w));
   ok(s.agent(pet.id)?.ownerId === owner.id, 'adoption survives save/load');

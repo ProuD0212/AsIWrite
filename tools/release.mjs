@@ -47,7 +47,10 @@ const zip = path.join(relDir, name);
 fs.rmSync(zip, { force: true });
 try {
   // name the entries explicitly: a leading "./" trips up Windows' Expand-Archive
-  execFileSync('tar', ['-a', '-cf', zip, '-C', outDir, ...fs.readdirSync(outDir)], { stdio: 'inherit' });
+  // Windows: use the system bsdtar — Git Bash puts GNU tar first on PATH, which reads "D:…" as a remote host
+  const winTar = process.platform === 'win32' ? path.join(process.env.SystemRoot ?? 'C:\Windows', 'System32', 'tar.exe') : '';
+  const tar = winTar && fs.existsSync(winTar) ? winTar : 'tar';
+  execFileSync(tar, ['-a', '-cf', zip, '-C', outDir, ...fs.readdirSync(outDir)], { stdio: 'inherit' });
   if (!fs.existsSync(zip) || fs.readFileSync(zip).subarray(0, 2).toString() !== 'PK') throw new Error('not a zip');
 } catch {
   fs.rmSync(zip, { force: true });

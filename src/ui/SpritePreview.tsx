@@ -21,6 +21,7 @@ export function SpritePreview({ appearance, kind, name, category, gender, mood =
     const layers = parseAppearance(appearance, kind, name || 'preview', category, gender ?? 'other');
     const facings: Facing[] = ['down', 'left', 'up', 'right'];
     let raf = 0;
+    let warned = false;
     const start = performance.now();
     const draw = (now: number) => {
       const t = (now - start) / 1000;
@@ -28,14 +29,20 @@ export function SpritePreview({ appearance, kind, name, category, gender, mood =
       ctx.clearRect(0, 0, CELL * 4, CELL);
       facings.forEach((f, i) => {
         const fake = {
-          kind, layers, x: 0, y: 0, facing: f, moving: true, animPhase: t * 7, mood: live.current.mood,
-          ai: { mode: 'wander' }, emote: undefined,
+          id: 'preview', kind, layers, x: 0, y: 0, facing: f, moving: true, animPhase: t * 7, mood: live.current.mood,
+          ai: { mode: 'wander', path: [], pathIndex: 0 }, emote: undefined,
         } as unknown as Agent;
         ctx.save();
         ctx.translate(CELL * i + CELL / 2, CELL - 5);
         const k = kind === 'animal' ? 1.3 : 0.92;
         ctx.scale(k, k);
-        drawAgent(ctx, fake, { t, seated: false, raining: live.current.raining, selected: false, hovered: false });
+        // a drawing error must not stop the preview loop
+        try {
+          drawAgent(ctx, fake, { t, seated: false, raining: live.current.raining, selected: false, hovered: false });
+        } catch (e) {
+          if (!warned) console.error('[미리보기] 그리기 오류', e);
+          warned = true;
+        }
         ctx.restore();
       });
       raf = requestAnimationFrame(draw);

@@ -120,7 +120,9 @@ function piece(L: AppearanceLayers, part: 'hairBack' | 'body' | 'head', f: 'down
 }
 
 /** a stable 0..1 per Will, so a crowd never blinks or fidgets in unison */
-function phaseOf(id: string): number {
+function phaseOf(id: string | undefined): number {
+  // previews and placement ghosts draw a stand-in Will without an id
+  if (!id) return 0;
   let h = 0;
   for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0;
   return (h % 1000) / 1000;
@@ -153,7 +155,7 @@ function poseOf(a: Agent, o: DrawOpts, gait: string): Pose {
   const ph = phaseOf(a.id);
   const t = o.t;
   const energy = a.persona?.energy ?? 0;
-  const arrived = a.ai.pathIndex >= (a.ai.path?.length ?? 0);
+  const arrived = (a.ai?.pathIndex ?? 0) >= (a.ai?.path?.length ?? 0);
   const p: Pose = { bob: 0, sy: 1, tilt: 0, headDY: 0, headDX: 0, lookX: 0, armL: 0, armR: 0, swing: 0, legPhase: 0, walking: false, blink: false, mouth: 'smile', sad: gait === 'slouch', lying: false };
   // blink every 2.5–5 s for ~0.13 s
   const bp = 2.5 + ph * 2.5;

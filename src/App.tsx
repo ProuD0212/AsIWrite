@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { ErrorBoundary } from './ui/ErrorBoundary';
 import { sfx } from './audio/sfx';
 import { describeCommand, INTENT_LABEL, interpret } from './commands/interpret';
 import { josa } from './engine/traits';
@@ -398,6 +399,7 @@ export default function App() {
         </div>
       )}
       {game && stage === 'game' && (
+        <ErrorBoundary label="HUD">
         <GameHUD
           game={game}
           onQuit={() => game.dispatch({ type: 'SYSTEM', action: 'QUIT' })}
@@ -413,6 +415,7 @@ export default function App() {
             pushToast({ ok: true, message: '📖 튜토리얼 끝! 이제 이 마을은 당신의 것이에요. 쓰는 대로 열어 보세요.' });
           }}
         />
+        </ErrorBoundary>
       )}
 
       {/* title layer — bright, cute, pixel art */}
