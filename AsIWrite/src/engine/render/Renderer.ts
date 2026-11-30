@@ -265,7 +265,7 @@ export class Renderer {
       const g = this.ghost;
       ctx.save();
       ctx.globalAlpha = 0.55;
-      const fake = { kind: g.person ? 'person' : 'animal', layers: g.layers, x: g.x, y: g.y, facing: 'down', moving: false, animPhase: t * 1.6, mood: 60, ai: { mode: 'idle' }, emote: null } as unknown as Agent;
+      const fake = { id: 'ghost', kind: g.person ? 'person' : 'animal', layers: g.layers, x: g.x, y: g.y, facing: 'down', moving: false, animPhase: t * 1.6, mood: 60, ai: { mode: 'idle', path: [], pathIndex: 0 }, emote: undefined } as unknown as Agent;
       drawAgent(ctx, fake, { t, seated: false, raining: false, selected: false, hovered: false });
       ctx.restore();
     }

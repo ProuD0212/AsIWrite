@@ -1,4 +1,4 @@
-import { Children, Fragment, useEffect, useRef, useState, type ReactNode } from 'react';
+import { Children, cloneElement, Fragment, isValidElement, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { GameCommand } from '../commands/schema';
 import type { Game } from '../engine/Game';
 import type { Weather } from '../engine/types';
@@ -183,5 +183,6 @@ export function Toolbar({ game, open, onQuit, onQuests, questsOpen }: { game: Ga
       <Item icon="🚪" label="타이틀로" onClick={onQuit} />
       </Fragment>,
   ];
-  return <FitColumns groups={groups.map((g) => Children.toArray((g as { props: { children: ReactNode } }).props.children))} />;
+  // Children.toArray keys every group '.0', '.1'…: prefix them per group so the merged columns stay unique
+  return <FitColumns groups={groups.map((g, gi) => Children.toArray((g as { props: { children: ReactNode } }).props.children).map((c) => (isValidElement(c) ? cloneElement(c, { key: `g${gi}${c.key ?? ''}` }) : c)))} />;
 }
