@@ -3,7 +3,7 @@
 #
 # 필요한 것은 전부 이 폴더의 .runtime 안에만 설치해요 — 컴퓨터의 다른 곳은 건드리지 않아요.
 #   · Node.js (버전 고정, 공식 SHA-256 확인)        .runtime/node-v…
-#   · 게임 묶음 (GitHub Release, SHA-256 확인)       .runtime/game-…   ← 없으면 소스에서 직접 빌드
+#   · 게임 묶음 (GitHub Release, SHA-256 확인)       .runtime/game-…   ← 못 받으면 (소스가 있을 때만) 소스에서 직접 빌드
 #   · 브라우저 프로필 (AI 모델·저장 파일·설정)        .runtime/browser
 #   · (크롬·엣지가 없을 때만) 휴대용 크롬              .runtime/chrome-…
 # 지우려면 launcher/Uninstall.command 를 실행하거나 .runtime 폴더를 지우면 돼요.
@@ -32,6 +32,9 @@ GAME_V="$(lock GAME_VERSION)"
 GAME_URL="${ASIWRITE_GAME_URL:-$(lock GAME_URL)}"
 GAME_SHA="$(lock GAME_SHA256)"
 if [ -n "$GAME_V" ] && [ -n "$GAME_URL" ] && [ -n "$GAME_SHA" ]; then GAME_DIR="$RT/game-$GAME_V"; FROM_SRC=0; else GAME_DIR="$RT/game-src"; FROM_SRC=1; fi
+# 배포본(main)에는 런처만 있어요. 소스에서 빌드하는 건 소스가 함께 있을 때(개발용 저장소)만.
+if [ -f "$ROOT/package.json" ]; then HAS_SRC=1; else HAS_SRC=0; fi
+if [ "$FROM_SRC" = 1 ] && [ "$HAS_SRC" = 0 ]; then fail "launcher/runtime.lock 에 게임 묶음 정보(GAME_*)가 없어요. 저장소를 다시 받아 주세요."; fi
 
 # 소스에서 빌드한 게임은 소스가 바뀌면 다시 빌드
 src_changed() { [ ! -f "$GAME_DIR/.built" ] || [ -n "$(find src public index.html package.json package-lock.json server -newer "$GAME_DIR/.built" -print -quit 2>/dev/null)" ]; }
@@ -119,6 +122,8 @@ elif [ ! -f "$GAME_DIR/server.mjs" ]; then
   z="$RT/game-$GAME_V.zip"
   if download "$GAME_URL" "$z" "$GAME_SHA"; then
     mkdir -p "$GAME_DIR" && (cd "$GAME_DIR" && unzip -q -o "$z") && rm -f "$z" || fail "게임 묶음 압축을 풀지 못했어요."
+  elif [ "$HAS_SRC" = 0 ]; then
+    fail "게임 묶음을 받지 못했어요. 인터넷 연결을 확인하고 다시 실행해 주세요."
   else
     say "  게임 묶음을 받지 못해 소스에서 직접 빌드할게요."
     GAME_DIR="$RT/game-src"
